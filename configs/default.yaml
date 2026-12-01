@@ -1,0 +1,8 @@
+# Phase 1 settings. Omit a setting to keep its built-in default.
+sample:
+  frame_count: 48
+  fps: 12
+  include_sar: true
+ingest:
+  # Also capped at half a frame interval to avoid accepting off-by-one matches.
+  timestamp_tolerance_ms: 20

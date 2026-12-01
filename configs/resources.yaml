@@ -1,0 +1,12 @@
+# Fictional inventory for the sample only. Keys match context facility IDs.
+synthetic: true
+risk_weights:
+  people: 35
+  damage: 25
+  population: 15
+  vulnerability: 15
+  accessibility: 10
+facilities:
+  hospital: {teams: 1, ambulances: 1, supplies: 24}
+  shelter: {teams: 1, boats: 1, supplies: 36}
+  fire: {teams: 1, boats: 1, supplies: 24}

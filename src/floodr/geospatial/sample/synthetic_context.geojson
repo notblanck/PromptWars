@@ -1,0 +1,390 @@
+{
+  "type": "FeatureCollection",
+  "synthetic": true,
+  "description": "Fictional OSM-style context and population grid",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              2.9994607951475762,
+              -0.0003618925478231068
+            ],
+            [
+              2.999838238544265,
+              -0.0003618925478377882
+            ],
+            [
+              2.999838238544265,
+              0.0003618925478377882
+            ],
+            [
+              2.9994607951475762,
+              0.0003618925478231068
+            ],
+            [
+              2.9994607951475762,
+              -0.0003618925478231068
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "zone",
+        "id": "west",
+        "synthetic": true,
+        "name": "West bank",
+        "population": 75,
+        "vulnerability": 0.4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              2.999838238544265,
+              -0.0003618925478377882
+            ],
+            [
+              3.000179734950799,
+              -0.00036189254783744766
+            ],
+            [
+              3.000179734950799,
+              0.00036189254783744766
+            ],
+            [
+              2.999838238544265,
+              0.0003618925478377882
+            ],
+            [
+              2.999838238544265,
+              -0.0003618925478377882
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "zone",
+        "id": "central",
+        "synthetic": true,
+        "name": "Central crossing",
+        "population": 125,
+        "vulnerability": 0.8
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              3.000179734950799,
+              -0.00036189254783744766
+            ],
+            [
+              3.000539204852407,
+              -0.0003618925478231068
+            ],
+            [
+              3.000539204852407,
+              0.0003618925478231068
+            ],
+            [
+              3.000179734950799,
+              0.00036189254783744766
+            ],
+            [
+              3.000179734950799,
+              -0.00036189254783744766
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "zone",
+        "id": "east",
+        "synthetic": true,
+        "name": "East settlement",
+        "population": 180,
+        "vulnerability": 0.6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.9995416758754403,
+          0.00028046672456639234
+        ]
+      },
+      "properties": {
+        "kind": "facility",
+        "id": "hospital",
+        "synthetic": true,
+        "name": "Northbank Hospital",
+        "facility_type": "hospital"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.999937092767209,
+          0.00029856135196720476
+        ]
+      },
+      "properties": {
+        "kind": "facility",
+        "id": "shelter",
+        "synthetic": true,
+        "name": "Crossing Shelter",
+        "facility_type": "shelter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.9995326891279035,
+          0.0001628516465222223
+        ]
+      },
+      "properties": {
+        "kind": "facility",
+        "id": "fire",
+        "synthetic": true,
+        "name": "Riverside Fire Station",
+        "facility_type": "fire station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            2.9995416758754403,
+            0.00028046672456639234
+          ],
+          [
+            2.999937092767209,
+            0.00029856135196720476
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "road",
+        "id": "R01",
+        "synthetic": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            2.999937092767209,
+            0.00029856135196720476
+          ],
+          [
+            3.000440350629462,
+            0.0002714194108713759
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "road",
+        "id": "R02",
+        "synthetic": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            2.9995416758754403,
+            0.00028046672456639234
+          ],
+          [
+            2.9995326891279035,
+            0.0001628516465222223
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "road",
+        "id": "R03",
+        "synthetic": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            2.9995326891279035,
+            0.0001628516465222223
+          ],
+          [
+            2.99993709276721,
+            0.00013570970543964832
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "road",
+        "id": "R04",
+        "synthetic": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            2.99993709276721,
+            0.00013570970543964832
+          ],
+          [
+            3.000440350629458,
+            0.00011761507804427007
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "road",
+        "id": "R05",
+        "synthetic": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            2.999937092767209,
+            0.00029856135196720476
+          ],
+          [
+            2.99993709276721,
+            0.00013570970543964832
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "road",
+        "id": "R06",
+        "synthetic": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            3.000440350629462,
+            0.0002714194108713759
+          ],
+          [
+            3.000440350629458,
+            0.00011761507804427007
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "road",
+        "id": "R07",
+        "synthetic": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            2.9995326891279035,
+            0.0001628516465222223
+          ],
+          [
+            2.999586609613143,
+            -0.00018999358761064098
+          ],
+          [
+            2.999775331311485,
+            -0.00023523015609370367
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "road",
+        "id": "R08",
+        "synthetic": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            2.999775331311485,
+            -0.00023523015609370367
+          ],
+          [
+            3.000044933737693,
+            -0.00025332478348740703
+          ],
+          [
+            3.000458324124541,
+            -0.00023523015608794756
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "road",
+        "id": "R09",
+        "synthetic": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            3.000440350629458,
+            0.00011761507804427007
+          ],
+          [
+            3.000458324124541,
+            -0.00023523015608794756
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "road",
+        "id": "R10",
+        "synthetic": true
+      }
+    }
+  ]
+}

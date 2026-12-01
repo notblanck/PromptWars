@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Floodr mission assessment and proposed response routes">
+  <title>Mission overview | Floodr</title>
+  <link rel="stylesheet" href="/assets/vendor/leaflet.css">
+  <link rel="stylesheet" href="/assets/dashboard.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to mission overview</a>
+  <header class="topbar">
+    <a class="brand" href="#main"><span class="brand-mark" aria-hidden="true">≈</span> Floodr</a>
+    <span class="top-label">Mission control</span>
+    <span class="top-mode"><span aria-hidden="true"></span> Local workspace</span>
+  </header>
+
+  <main class="layout" id="main">
+    <div class="heading">
+      <div>
+        <p class="eyebrow">DISASTER ASSESSMENT</p>
+        <h1>Mission overview</h1>
+        <p class="subtitle">Review flood extent, observed objects and proposed resource assignments.</p>
+      </div>
+      <div class="mission-controls" id="mission-controls">
+        <div class="select-wrap">
+          <label for="mission-select">Mission</label>
+          <select id="mission-select"><option value="">Select a mission</option></select>
+        </div>
+        <button type="button" class="primary" id="run-demo">Run synthetic mission</button>
+      </div>
+    </div>
+    <p id="status" class="status" role="status">Loading mission results…</p>
+
+    <section id="results" hidden aria-labelledby="result-heading">
+      <div class="result-line">
+        <h2 id="result-heading">Assessment</h2>
+        <span id="mission-label" class="provenance"></span>
+      </div>
+      <div class="metrics" id="metrics" aria-label="Mission metrics"></div>
+
+      <div class="workspace">
+        <section class="panel map-panel" aria-labelledby="map-heading">
+          <div class="panel-heading">
+            <div><h2 id="map-heading">Situation map</h2><p>Flood extent, staging routes and field observations</p></div>
+            <div class="toggle" id="imagery-toggle" role="group" aria-label="Imagery period">
+              <button type="button" data-period="before" aria-pressed="false">Before</button>
+              <button type="button" data-period="after" aria-pressed="true">After</button>
+            </div>
+          </div>
+          <div id="map" aria-label="Interactive situation map. Tab to navigate the map or use the text summaries below."></div>
+          <fieldset id="layer-controls" class="legend"><legend>Map layers</legend></fieldset>
+          <p id="road-summary" class="map-summary"></p>
+        </section>
+
+        <section class="panel priorities" aria-labelledby="priority-heading">
+          <div class="panel-heading"><div><h2 id="priority-heading">Response priorities</h2><p>Ranked zones and proposed assignments</p></div></div>
+          <p id="plan-summary" class="plan-summary"></p>
+          <div id="priorities"></div>
+        </section>
+      </div>
+
+      <div class="detail-grid">
+        <section class="panel detail-panel" aria-labelledby="accuracy-heading">
+          <h2 id="accuracy-heading">Georeferencing accuracy</h2>
+          <div id="accuracy"></div>
+        </section>
+        <section class="panel detail-panel" id="downloads-panel" aria-labelledby="exports-heading">
+          <h2 id="exports-heading">Mission exports</h2>
+          <ul id="downloads" class="downloads"></ul>
+        </section>
+      </div>
+      <section class="panel detail-panel" id="video-panel" hidden aria-labelledby="video-heading">
+        <h2 id="video-heading">Annotated UAV video</h2>
+        <video id="mission-video" controls preload="metadata" aria-label="Annotated mission footage"></video>
+        <p>Object classes, track IDs and frame timing are also available in the detection CSV.</p>
+      </section>
+    </section>
+  </main>
+  <footer class="layout footer">Floodr · Prototype decision support. Verify field conditions before dispatch.</footer>
+  <!-- MISSION_PAYLOAD -->
+  <script src="/assets/vendor/leaflet.js"></script>
+  <script src="/assets/dashboard.js"></script>
+</body>
+</html>

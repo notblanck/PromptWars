@@ -1,0 +1,55 @@
+[build-system]
+requires = ["setuptools==80.9.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "floodr"
+version = "0.1.0"
+description = "Offline-first UAV and satellite disaster assessment prototype"
+readme = "README.md"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "numpy==2.4.4",
+    "PyYAML==6.0.3",
+    "rasterio==1.4.4",
+    "pyproj==3.7.2",
+    "shapely==2.1.2",
+    "networkx==3.6.1",
+    "matplotlib==3.10.8",
+    "fastapi==0.135.1",
+    "uvicorn==0.41.0",
+    "httpx==0.28.1",
+]
+
+[project.optional-dependencies]
+headless = ["opencv-python-headless==4.13.0.92"]
+test = ["pytest==9.2.0", "pytest-cov==7.0.0"]
+osm = ["osmnx==2.0.7"]
+yolo = [
+    "ultralytics==8.3.237",
+    "opencv-python==4.13.0.92",
+    "torch==2.9.1",
+    "torchvision==0.24.1",
+    "onnx==1.20.1",
+    "onnxruntime==1.23.2",
+]
+
+[project.scripts]
+floodr = "floodr.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+floodr = ["py.typed", "viz/static/*", "viz/static/vendor/*", "geospatial/sample/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = ["--strict-config", "--strict-markers"]
+
+[tool.coverage.run]
+source = ["floodr"]
+patch = ["subprocess"]
+
+[tool.coverage.report]
+show_missing = true

@@ -1,0 +1,91 @@
+{
+  "synthetic": true,
+  "target_mean_m": 10,
+  "control_accuracy": {
+    "count": 4,
+    "mean_m": 0.18675445309465838,
+    "median_m": 0.24460296368311743,
+    "rmse_m": 0.2137896922496904,
+    "p90_m": 0.2492887945371256,
+    "passed": true
+  },
+  "expected_controls": 4,
+  "object_errors": [
+    {
+      "frame_index": 0,
+      "object_class": "person",
+      "track_id": 4,
+      "error_m": 0.24474483756809398
+    },
+    {
+      "frame_index": 0,
+      "object_class": "vehicle",
+      "track_id": 5,
+      "error_m": 0.006575680345688007
+    },
+    {
+      "frame_index": 47,
+      "object_class": "person",
+      "track_id": 4,
+      "error_m": 0.24446108979814088
+    },
+    {
+      "frame_index": 47,
+      "object_class": "vehicle",
+      "track_id": 5,
+      "error_m": 0.2512362046667106
+    }
+  ],
+  "synthetic_noise": [
+    {
+      "noise_multiplier": 0,
+      "synthetic": true,
+      "count": 450,
+      "mean_m": 0.0,
+      "median_m": 0.0,
+      "rmse_m": 0.0,
+      "p90_m": 0.0,
+      "passed": true
+    },
+    {
+      "noise_multiplier": 1,
+      "synthetic": true,
+      "count": 450,
+      "mean_m": 2.575647027529886,
+      "median_m": 2.443577773706747,
+      "rmse_m": 2.9058262272487303,
+      "p90_m": 4.503644867859446,
+      "passed": true
+    },
+    {
+      "noise_multiplier": 2,
+      "synthetic": true,
+      "count": 450,
+      "mean_m": 5.039879737746115,
+      "median_m": 4.650107371827454,
+      "rmse_m": 5.720701379894972,
+      "p90_m": 8.831878279750173,
+      "passed": true
+    },
+    {
+      "noise_multiplier": 4,
+      "synthetic": true,
+      "count": 450,
+      "mean_m": 10.095983691201019,
+      "median_m": 8.836141634826422,
+      "rmse_m": 11.81698593726003,
+      "p90_m": 19.085364482243442,
+      "passed": false
+    },
+    {
+      "noise_multiplier": 8,
+      "synthetic": true,
+      "count": 450,
+      "mean_m": 20.486402322962903,
+      "median_m": 18.547243079852613,
+      "rmse_m": 24.30906272512672,
+      "p90_m": 36.508966228952794,
+      "passed": false
+    }
+  ]
+}

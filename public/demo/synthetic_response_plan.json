@@ -1,0 +1,242 @@
+{
+  "synthetic": true,
+  "method": "deterministic_evidence_rules",
+  "narration_provider": "rules",
+  "summary": "3 zones ranked and 3 assigned resources by road.",
+  "zones": [
+    {
+      "zone_id": "central",
+      "name": "Central crossing",
+      "rank": 1,
+      "score": 38.88,
+      "explanation": "Central crossing is priority 1 at 38.88/100. Largest factors: people (+17.5), vulnerability (+12.0). Evidence includes 1 person track(s), 0 major or higher building indicator(s), and 584 m\u00b2 affected. 2 base(s) can send resources by road to dry staging.",
+      "evidence": {
+        "people": 1,
+        "vehicles": 0,
+        "population": 125,
+        "vulnerability": 0.8,
+        "affected_m2": 584.5,
+        "buildings": [
+          {
+            "track_id": 2,
+            "damage": "none",
+            "confidence": 0.55,
+            "flood_overlap": 0.003,
+            "visual_change": 0.005,
+            "indicator_score": 0.004,
+            "method": "aligned_rgb_change"
+          }
+        ],
+        "accessible_bases": 3,
+        "score_components": {
+          "people": 17.5,
+          "damage": 0.0,
+          "population": 9.375,
+          "vulnerability": 12.0,
+          "accessibility": 0.0
+        }
+      },
+      "needs": {
+        "teams": 1,
+        "boats": 1,
+        "ambulances": 1,
+        "supplies": 12
+      },
+      "unmet": {
+        "teams": 0,
+        "boats": 0,
+        "ambulances": 0,
+        "supplies": 0
+      },
+      "assignments": [
+        {
+          "facility_id": "shelter",
+          "facility_name": "Crossing Shelter",
+          "distance_m": 0.0,
+          "resources": {
+            "teams": 1,
+            "boats": 1,
+            "ambulances": 0,
+            "supplies": 12
+          },
+          "explanation": "Allocated from the nearest eligible base with stock for these items."
+        },
+        {
+          "facility_id": "hospital",
+          "facility_name": "Northbank Hospital",
+          "distance_m": 44.1,
+          "resources": {
+            "teams": 0,
+            "boats": 0,
+            "ambulances": 1,
+            "supplies": 0
+          },
+          "explanation": "Allocated from the nearest eligible base with stock for these items."
+        }
+      ]
+    },
+    {
+      "zone_id": "east",
+      "name": "East settlement",
+      "rank": 2,
+      "score": 32.24,
+      "explanation": "East settlement is priority 2 at 32.24/100. Largest factors: population (+13.5), vulnerability (+9.0). Evidence includes 0 person track(s), 0 major or higher building indicator(s), and 661 m\u00b2 affected. 3 base(s) can send resources by road to dry staging.",
+      "evidence": {
+        "people": 0,
+        "vehicles": 1,
+        "population": 180,
+        "vulnerability": 0.6,
+        "affected_m2": 660.5,
+        "buildings": [
+          {
+            "track_id": 3,
+            "damage": "minor",
+            "confidence": 0.55,
+            "flood_overlap": 0.0,
+            "visual_change": 1.0,
+            "indicator_score": 0.35,
+            "method": "aligned_rgb_change"
+          }
+        ],
+        "accessible_bases": 3,
+        "score_components": {
+          "people": 0.0,
+          "damage": 7.5,
+          "population": 13.5,
+          "vulnerability": 9.0,
+          "accessibility": 2.244
+        }
+      },
+      "needs": {
+        "teams": 1,
+        "boats": 1,
+        "ambulances": 0,
+        "supplies": 18
+      },
+      "unmet": {
+        "teams": 0,
+        "boats": 0,
+        "ambulances": 0,
+        "supplies": 0
+      },
+      "assignments": [
+        {
+          "facility_id": "shelter",
+          "facility_name": "Crossing Shelter",
+          "distance_m": 56.1,
+          "resources": {
+            "teams": 0,
+            "boats": 0,
+            "ambulances": 0,
+            "supplies": 18
+          },
+          "explanation": "Allocated from the nearest eligible base with stock for these items."
+        },
+        {
+          "facility_id": "hospital",
+          "facility_name": "Northbank Hospital",
+          "distance_m": 100.2,
+          "resources": {
+            "teams": 1,
+            "boats": 0,
+            "ambulances": 0,
+            "supplies": 0
+          },
+          "explanation": "Allocated from the nearest eligible base with stock for these items."
+        },
+        {
+          "facility_id": "fire",
+          "facility_name": "Riverside Fire Station",
+          "distance_m": 101.2,
+          "resources": {
+            "teams": 0,
+            "boats": 1,
+            "ambulances": 0,
+            "supplies": 0
+          },
+          "explanation": "Allocated from the nearest eligible base with stock for these items."
+        }
+      ]
+    },
+    {
+      "zone_id": "west",
+      "name": "West bank",
+      "rank": 3,
+      "score": 11.62,
+      "explanation": "West bank is priority 3 at 11.62/100. Largest factors: vulnerability (+6.0), population (+5.6). Evidence includes 0 person track(s), 0 major or higher building indicator(s), and 765 m\u00b2 affected. 1 base(s) can send resources by road to dry staging. Some requested resources remain unassigned.",
+      "evidence": {
+        "people": 0,
+        "vehicles": 0,
+        "population": 75,
+        "vulnerability": 0.4,
+        "affected_m2": 764.6,
+        "buildings": [
+          {
+            "track_id": 1,
+            "damage": "none",
+            "confidence": 0.55,
+            "flood_overlap": 0.0,
+            "visual_change": 0.0,
+            "indicator_score": 0.0,
+            "method": "aligned_rgb_change"
+          }
+        ],
+        "accessible_bases": 3,
+        "score_components": {
+          "people": 0.0,
+          "damage": 0.0,
+          "population": 5.625,
+          "vulnerability": 6.0,
+          "accessibility": 0.0
+        }
+      },
+      "needs": {
+        "teams": 1,
+        "boats": 1,
+        "ambulances": 0,
+        "supplies": 7
+      },
+      "unmet": {
+        "teams": 0,
+        "boats": 1,
+        "ambulances": 0,
+        "supplies": 0
+      },
+      "assignments": [
+        {
+          "facility_id": "fire",
+          "facility_name": "Riverside Fire Station",
+          "distance_m": 0.0,
+          "resources": {
+            "teams": 1,
+            "boats": 0,
+            "ambulances": 0,
+            "supplies": 7
+          },
+          "explanation": "Allocated from the nearest eligible base with stock for these items."
+        }
+      ]
+    }
+  ],
+  "remaining_inventory": {
+    "hospital": {
+      "teams": 0,
+      "boats": 0,
+      "ambulances": 0,
+      "supplies": 24
+    },
+    "shelter": {
+      "teams": 0,
+      "boats": 0,
+      "ambulances": 0,
+      "supplies": 6
+    },
+    "fire": {
+      "teams": 0,
+      "boats": 0,
+      "ambulances": 0,
+      "supplies": 17
+    }
+  },
+  "routing_note": "Routes end at dry road staging. Water travel and field conditions require verification."
+}
